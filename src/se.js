@@ -248,7 +248,7 @@ D.Se.prototype = {
     se.setDecorations();
   },
   isInputLine(line) { // line in []IO 1 (to match monaco)
-    return [11, 14].includes(this.lines[line - 1].type);
+    return [11, 14].includes(this.lines[line - 2].type);
   },
   add(s, type) { // append text to session
     const se = this;
