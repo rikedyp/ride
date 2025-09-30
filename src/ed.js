@@ -564,7 +564,7 @@ D.Ed.prototype = {
     ed.setStop();
     if (ed.tc) {
       ed.hl();
-      u.lineNumber = ed.HIGHLIGHT.lineStart;
+      u.lineNumber = ed.HIGHLIGHT ? ed.HIGHLIGHT.lineStart : 0;
     }
     if (ed.firstOpen) {
       if (lines.length === 1 && /\s?[a-z|@]+$/.test(lines[0])) u.column = model.getLineContent(1).length + 1;
